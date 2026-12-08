@@ -13,13 +13,16 @@ All times are GMT (= UTC). Temperatures are in tenths of a degree C, as the hub 
 
 ## Summary
 
-Two separate behaviours were recorded.
+**The fault: the controller gets stuck with `InterlockActive` not true.** "Stuck" here means exactly this:
+the hub is sending the zone 100 % demand and the controller's Zone 1 LED is on, but
+`UnderFloorHeating[6].InterlockActive` is false or missing, the controller's Pump and Boiler LEDs are off,
+and the hub's channel demand stays at 0, so the boiler is never called for underfloor heating. In normal
+operation `InterlockActive` goes true in the same sample as the demand. In the logged period the stuck
+state began after short power interruptions and was cleared by a longer power-off.
 
-1. **The controller goes offline by itself** for 45 minutes or more, shortly after the hub re-checks
-   its bindings. Heating is interrupted while it is offline.
-2. **After a short power interruption the controller comes back in a stuck state**: it follows the hub's
-   zone commands but never switches its pump and boiler outputs and never reports `InterlockActive`,
-   so the hub never calls the boiler for underfloor heating. A longer power-off clears it.
+**A second observation, which may be normal behaviour:** the controller goes offline for 45 minutes or
+more shortly after the hub re-checks its bindings, and recovers by itself. It is recorded here because it
+interrupts heating while it lasts; it may be unrelated to the stuck state.
 
 The radio link was good throughout (-55 to -65 dBm both ways, "Good"/"VeryGood").
 
@@ -33,7 +36,7 @@ Five UFH heat calls (6 Dec 07:30, 20:35; 7 Dec 07:30, 13:05, 17:25). Each time, 
 
 The room then warms about 1 C per hour. Controller LEDs: Power, Setup, Zone 1, Pump, Boiler (5 lit).
 
-## Fault 1: controller offline after the hub's binding check
+## Observation: controller offline after the hub's binding check (possibly normal, self-recovering)
 
 | Hub marks bindings `Unchecked` -> `SetCorrectly` | Devices | Then |
 |---|---|---|
@@ -45,7 +48,7 @@ The room then warms about 1 C per hour. Controller LEDs: Power, Setup, Zone 1, P
 
 The thermostat (device 2) and iTRV 3 use the controller as their Zigbee parent, so they drop with it.
 
-## Fault 2: stuck after a short power interruption
+## The fault: stuck (`InterlockActive` not true) after a short power interruption
 
 | Spur switched off | Off for | Hub `lastResetReason` | Underfloor heating afterwards |
 |---|---|---|---|
