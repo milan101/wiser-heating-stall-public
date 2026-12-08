@@ -1,0 +1,32 @@
+=== 10:51:44 identify off
+   strip: pending 0 identify False rssi {'Rssi': -61, 'Lqi': 156} {'Rssi': -55, 'Lqi': 180}
+   strip: pending 0 identify False rssi {'Rssi': -61, 'Lqi': 156} {'Rssi': -55, 'Lqi': 180}
+=== 10:52:00 STEP 2: ZONE DEMAND -> 0
+10:52:05 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:52:18 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:52:27 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:52:36 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:52:44 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:52:52 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:00 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:09 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:17 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:25 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:33 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+10:53:47 room 100 0 FromManualOverride | ufh dem 0 ilk MISSING mT MISSING | ch 0 Off
+   strip: pending 0 identify False rssi {'Rssi': -60, 'Lqi': 160} {'Rssi': -55, 'Lqi': 180}
+=== 10:53:55 STEP 3: ZONE DEMAND -> 100
+10:53:55 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:03 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:11 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:20 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:28 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:41 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:49 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:54:59 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:55:11 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:55:20 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:55:28 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+10:55:42 room 210 100 FromSchedule | ufh dem 100 ilk MISSING mT MISSING | ch 0 Off
+   strip: pending 0 identify False rssi {'Rssi': -60, 'Lqi': 160} {'Rssi': -55, 'Lqi': 180}
+=== 10:55:50 done

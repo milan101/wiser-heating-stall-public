@@ -1,0 +1,420 @@
+{
+ "captured_utc": "2026-12-07T22:08:10Z",
+ "domain": {
+  "System": {
+   "PairingStatus": "Paired",
+   "provisionTokenFailCount": 2,
+   "provisionTokenRequestCount": 2,
+   "TimeZoneOffset": 0,
+   "AutomaticDaylightSaving": true,
+   "SystemMode": "Heat",
+   "FotaEnabled": true,
+   "ValveProtectionEnabled": false,
+   "EcoModeEnabled": true,
+   "AwayModeAffectsHotWater": true,
+   "AwayModeSetPointLimit": 160,
+   "BoilerSettings": {
+    "ControlType": "HeatSourceType_RelayControlled",
+    "FuelType": "Gas",
+    "CycleRate": "CPH_6",
+    "OnOffHysteresis": 5
+   },
+   "CoolingModeDefaultSetpoint": 210,
+   "CoolingAwayModeSetpointLimit": -200,
+   "ComfortModeEnabled": false,
+   "PreheatTimeLimit": 10800,
+   "DegradedModeSetpointThreshold": 180,
+   "UfhOrphanModeOutput": "On",
+   "isMigrated": false,
+   "UnixTime": 1796681280,
+   "ActiveSystemVersion": "3.18.3-5295b98e44",
+   "BrandName": "WiserHeat",
+   "CloudConnectionStatus": "Connected",
+   "ChipId": "0xa1120e00",
+   "LocalDateAndTime": {
+    "Year": 2026,
+    "Month": "December",
+    "Date": 7,
+    "Day": "Monday",
+    "Time": 2208
+   },
+   "HeatingButtonOverrideState": "Off",
+   "HotWaterButtonOverrideState": "Off",
+   "OpenThermConnectionStatus": "Disconnected",
+   "isTrialist": false,
+   "isProvisioned": true,
+   "HardwareGeneration": 1
+  },
+  "Cloud": {
+   "DetailedPublishing": false,
+   "EnableFullScheduleTelemetry": true,
+   "BlockPublishing": {
+    "RoomTimeSeries": false,
+    "EcoMode": false,
+    "BoilerOnOffEvent": true,
+    "HotWaterOnOffEvent": true,
+    "PercentageDemand": true,
+    "FotaProgress": false,
+    "SupportPackage": false,
+    "PairingToken": false,
+    "Notification": false,
+    "Describe": false,
+    "EntireDataModel": false,
+    "ScheduleUpdate": false,
+    "SmartPlugUpdate": false,
+    "LightUpdate": false,
+    "ShutterUpdate": false,
+    "TemperatureChangeEvent": false,
+    "EventSeriesDiagnostic": false
+   },
+   "WiserApiHost": "api-nl.wiserair.com",
+   "BootStrapApiHost": "bootstrap.gl.struxurewarecloud.com"
+  },
+  "HeatingChannel": [
+   {
+    "id": 1,
+    "Name": "Channel-1",
+    "RoomIds": [
+     2,
+     3
+    ],
+    "UfhIds": [
+     6
+    ],
+    "PercentageDemand": 0,
+    "DemandOnOffOutput": "Off",
+    "HeatingRelayState": "Off",
+    "IsSmartValvePreventingDemand": true
+   }
+  ],
+  "Room": [
+   {
+    "id": 1,
+    "ScheduleId": 1,
+    "HeatingRate": 1200,
+    "RoomStatId": 2,
+    "UnderFloorHeatingId": 6,
+    "UfhRelayIds": [
+     1
+    ],
+    "FloorSensorAttached": false,
+    "Name": "Downstairs",
+    "Mode": "Auto",
+    "WindowDetectionActive": false,
+    "CalculatedTemperature": 211,
+    "CurrentSetPoint": 180,
+    "PercentageDemand": 0,
+    "ControlOutputState": "Off",
+    "SetpointOrigin": "FromSchedule",
+    "DisplayedSetPoint": 180,
+    "ScheduledSetPoint": 180,
+    "RoundedAlexaTemperature": 210,
+    "EffectiveMode": "Auto",
+    "PercentageDemandForItrv": 0,
+    "ControlDirection": "Heat",
+    "HeatingType": "HydronicUFH"
+   },
+   {
+    "id": 2,
+    "ScheduleId": 2,
+    "HeatingRate": 1200,
+    "SmartValveIds": [
+     4,
+     3
+    ],
+    "Name": "Front bedroom",
+    "Mode": "Auto",
+    "DemandType": "Modulating",
+    "WindowDetectionActive": false,
+    "CalculatedTemperature": 183,
+    "CurrentSetPoint": 160,
+    "PercentageDemand": 0,
+    "ControlOutputState": "Off",
+    "WindowState": "Closed",
+    "SetpointOrigin": "FromSchedule",
+    "DisplayedSetPoint": 160,
+    "ScheduledSetPoint": 160,
+    "RoundedAlexaTemperature": 185,
+    "EffectiveMode": "Auto",
+    "PercentageDemandForItrv": 0,
+    "ControlDirection": "Heat",
+    "HeatingType": "HydronicRadiator"
+   },
+   {
+    "id": 3,
+    "ScheduleId": 3,
+    "HeatingRate": 1200,
+    "SmartValveIds": [
+     5
+    ],
+    "Name": "Back bedroom",
+    "Mode": "Auto",
+    "DemandType": "Modulating",
+    "WindowDetectionActive": false,
+    "CalculatedTemperature": 202,
+    "CurrentSetPoint": 200,
+    "PercentageDemand": 0,
+    "ControlOutputState": "Off",
+    "WindowState": "Closed",
+    "SetpointOrigin": "FromSchedule",
+    "DisplayedSetPoint": 200,
+    "ScheduledSetPoint": 200,
+    "RoundedAlexaTemperature": 200,
+    "EffectiveMode": "Auto",
+    "PercentageDemandForItrv": 0,
+    "ControlDirection": "Heat",
+    "HeatingType": "HydronicRadiator"
+   }
+  ],
+  "Device": [
+   {
+    "id": 0,
+    "NodeId": 0,
+    "ProductType": "Controller",
+    "ProductIdentifier": "Controller",
+    "ActiveFirmwareVersion": "3.18.3",
+    "ModelIdentifier": "WT714R1S0902",
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "Poor",
+    "ReceptionOfController": {
+     "Rssi": -78
+    }
+   },
+   {
+    "id": 6,
+    "NodeId": 50544,
+    "ProductType": "UnderFloorHeating",
+    "ProductIdentifier": "UnderFloorHeating",
+    "ActiveFirmwareVersion": "0.32.2",
+    "ModelIdentifier": "UFHFull",
+    "SerialNumber": "7CC6B6FFFE1A7B04",
+    "ProductModel": "UFHFull",
+    "OtaImageQueryCount": 0,
+    "LastOtaImageQueryCount": 0,
+    "ParentNodeId": 0,
+    "OtaVersion": 32002,
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "Good",
+    "ReceptionOfController": {
+     "Rssi": -61,
+     "Lqi": 156
+    },
+    "ReceptionOfDevice": {
+     "Rssi": -54,
+     "Lqi": 184
+    },
+    "BindingsStatus": "SetCorrectly",
+    "ReportConfigStatus": "SetCorrectly"
+   },
+   {
+    "id": 2,
+    "NodeId": 11271,
+    "ProductType": "RoomStat",
+    "ProductIdentifier": "RoomStat",
+    "ActiveFirmwareVersion": "0.60.3",
+    "ModelIdentifier": "Thermostat",
+    "SerialNumber": "F4B3B1FFFEE2DB34",
+    "ProductModel": "Thermostat",
+    "OtaImageQueryCount": 0,
+    "LastOtaImageQueryCount": 0,
+    "ParentNodeId": 50544,
+    "OtaVersion": 60003,
+    "OtaHardwareVersion": 256,
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "VeryGood",
+    "BatteryVoltage": 27,
+    "BatteryLevel": "Normal",
+    "ReceptionOfController": {
+     "Rssi": -50,
+     "Lqi": 200
+    },
+    "ReceptionOfDevice": {
+     "Rssi": -55,
+     "Lqi": 180
+    },
+    "BindingsStatus": "SetCorrectly",
+    "ReportConfigStatus": "SetCorrectly"
+   },
+   {
+    "id": 3,
+    "NodeId": 29114,
+    "ProductType": "iTRV",
+    "ProductIdentifier": "iTRV",
+    "ActiveFirmwareVersion": "0.62.0",
+    "ModelIdentifier": "iTRV",
+    "SerialNumber": "881A14FFFE10CC9A",
+    "ProductModel": "iTRV",
+    "OtaImageQueryCount": 0,
+    "LastOtaImageQueryCount": 0,
+    "ParentNodeId": 50544,
+    "OtaVersion": 62000,
+    "OtaHardwareVersion": 0,
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "Poor",
+    "BatteryVoltage": 26,
+    "BatteryLevel": "Low",
+    "ReceptionOfController": {
+     "Rssi": -86,
+     "Lqi": 56
+    },
+    "ReceptionOfDevice": {
+     "Rssi": -54,
+     "Lqi": 184
+    },
+    "BindingsStatus": "SetCorrectly",
+    "ReportConfigStatus": "SetCorrectly"
+   },
+   {
+    "id": 4,
+    "NodeId": 15827,
+    "ProductType": "iTRV",
+    "ProductIdentifier": "iTRV",
+    "ActiveFirmwareVersion": "0.62.0",
+    "ModelIdentifier": "iTRV",
+    "SerialNumber": "881A14FFFE119084",
+    "ProductModel": "iTRV",
+    "OtaImageQueryCount": 0,
+    "LastOtaImageQueryCount": 0,
+    "ParentNodeId": 50544,
+    "OtaVersion": 62000,
+    "OtaHardwareVersion": 0,
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "Poor",
+    "BatteryVoltage": 26,
+    "BatteryLevel": "Low",
+    "ReceptionOfController": {
+     "Rssi": -92,
+     "Lqi": 32
+    },
+    "ReceptionOfDevice": {
+     "Rssi": -55,
+     "Lqi": 180
+    },
+    "BindingsStatus": "SetCorrectly",
+    "ReportConfigStatus": "SetCorrectly"
+   },
+   {
+    "id": 5,
+    "NodeId": 60174,
+    "ProductType": "iTRV",
+    "ProductIdentifier": "iTRV",
+    "ActiveFirmwareVersion": "0.62.0",
+    "ModelIdentifier": "iTRV",
+    "SerialNumber": "E8E07EFFFE2B5E2B",
+    "ProductModel": "iTRV",
+    "OtaImageQueryCount": 0,
+    "LastOtaImageQueryCount": 0,
+    "ParentNodeId": 0,
+    "OtaVersion": 62000,
+    "OtaHardwareVersion": 0,
+    "DeviceLockEnabled": false,
+    "DisplayedSignalStrength": "Medium",
+    "BatteryVoltage": 27,
+    "BatteryLevel": "OneThird",
+    "ReceptionOfController": {
+     "Rssi": -76,
+     "Lqi": 96
+    },
+    "ReceptionOfDevice": {
+     "Rssi": -74,
+     "Lqi": 104
+    },
+    "BindingsStatus": "SetCorrectly",
+    "ReportConfigStatus": "SetCorrectly"
+   }
+  ],
+  "Zigbee": {
+   "JPANCount": 23,
+   "NetworkChannel": 25,
+   "ZigbeeModuleVersion": "1.2.0-3d1043a1",
+   "ZigbeeEUI": "28DBA7FFFE234971"
+  },
+  "SmartValve": [
+   {
+    "id": 3,
+    "MountingOrientation": "Vertical",
+    "SetPoint": 160,
+    "MeasuredTemperature": 170,
+    "PercentageDemand": 0,
+    "WindowState": "Closed"
+   },
+   {
+    "id": 4,
+    "MountingOrientation": "Vertical",
+    "SetPoint": 160,
+    "MeasuredTemperature": 197,
+    "PercentageDemand": 0,
+    "WindowState": "Closed"
+   },
+   {
+    "id": 5,
+    "MountingOrientation": "Vertical",
+    "SetPoint": 200,
+    "MeasuredTemperature": 202,
+    "PercentageDemand": 0,
+    "WindowState": "Closed"
+   }
+  ],
+  "RoomStat": [
+   {
+    "id": 2,
+    "SetPoint": 180,
+    "MeasuredTemperature": 211,
+    "MeasuredHumidity": 62
+   }
+  ],
+  "UnderFloorHeating": [
+   {
+    "id": 6,
+    "IsFullStrip": true,
+    "Relays": [
+     {
+      "id": 1,
+      "Polarity": false,
+      "DemandPercentage": 0
+     },
+     {
+      "id": 2,
+      "Polarity": false
+     },
+     {
+      "id": 3,
+      "Polarity": false
+     },
+     {
+      "id": 4,
+      "Polarity": false
+     },
+     {
+      "id": 5,
+      "Polarity": false
+     },
+     {
+      "id": 6,
+      "Polarity": false
+     }
+    ],
+    "Name": "Downstairs",
+    "MinHeatFloorTemperature": -200,
+    "MaxHeatFloorTemperature": 270,
+    "DewDetected": false,
+    "MeasuredTemperature": 0,
+    "DeviceMode": "Heat",
+    "InterlockActive": false
+   }
+  ],
+  "DeviceCapabilityMatrix": {
+   "Roomstat": true,
+   "ITRV": true,
+   "SmartPlug": true,
+   "UFH": true,
+   "UFHFloorTempSensor": true,
+   "UFHDewSensor": true,
+   "HACT": false,
+   "LACT": false,
+   "Light": false,
+   "Shutter": false,
+   "LoadController": true
+  }
+ }
+}
