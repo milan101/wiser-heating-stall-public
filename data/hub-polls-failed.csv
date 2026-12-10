@@ -514,3 +514,300 @@ time_utc,target,error
 2026-12-08 11:10:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
 2026-12-08 11:18:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
 2026-12-08 11:19:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 12:02:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 12:20:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 13:56:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 14:46:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 14:51:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 16:43:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 19:18:05,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-08 19:19:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 19:52:15,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-08 20:21:47,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:28:47,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:31:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:36:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:42:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:51:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:53:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:55:17,hub_status,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 0 bytes received')
+2026-12-08 20:55:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:56:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:57:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-08 20:58:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 01:50:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 03:33:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 05:04:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 06:20:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 06:31:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 06:47:47,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 07:26:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 07:35:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 07:54:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:05:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:13:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:16:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:22:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:44:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:52:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 08:59:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 09:13:28,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 09:24:38,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 09:28:48,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 10:41:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 13:13:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 16:02:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 16:35:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 16:51:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 17:22:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 18:00:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 18:08:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 19:53:28,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:04:18,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:04:38,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:06:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:06:58,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:15:48,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:16:48,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:17:08,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:21:18,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:28:20,hub_schedules,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-09 20:30:20,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:32:00,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:34:50,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:35:30,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:35:40,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:41:01,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:41:31,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:43:31,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:44:51,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:45:01,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:48:01,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7015 bytes received')
+2026-12-09 20:48:41,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-09 20:49:51,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-09 20:51:54,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 4159 bytes received')
+2026-12-09 20:51:54,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:52:05,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 20:52:57,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 20:54:07,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-09 20:54:17,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 20:56:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:56:27,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 20:56:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 20:57:07,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-09 20:59:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:00:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:02:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:10:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:18:47,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:19:07,hub_status,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-09 21:20:10,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-09 21:20:20,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:28:30,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:28:50,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:30:30,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:31:40,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:33:00,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 21:33:30,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:37:10,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:39:40,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:42:40,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 4159 bytes received')
+2026-12-09 21:42:50,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 21:42:50,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:01,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 21:43:01,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:13,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:43:13,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:23,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 992 ms: Could not connect to server')
+2026-12-09 21:43:23,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:33,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1007 ms: Could not connect to server')
+2026-12-09 21:43:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:43,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 993 ms: Could not connect to server')
+2026-12-09 21:43:43,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:43:53,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1008 ms: Could not connect to server')
+2026-12-09 21:43:53,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:03,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 969 ms: Could not connect to server')
+2026-12-09 21:44:03,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:13,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1004 ms: Could not connect to server')
+2026-12-09 21:44:13,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:23,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 991 ms: Could not connect to server')
+2026-12-09 21:44:23,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:33,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:44:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:43,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 991 ms: Could not connect to server')
+2026-12-09 21:44:43,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:44:53,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1012 ms: Could not connect to server')
+2026-12-09 21:44:53,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:03,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1026 ms: Could not connect to server')
+2026-12-09 21:45:03,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:13,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1009 ms: Could not connect to server')
+2026-12-09 21:45:13,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:23,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 989 ms: Could not connect to server')
+2026-12-09 21:45:23,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:33,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:45:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:43,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 989 ms: Could not connect to server')
+2026-12-09 21:45:43,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:45:53,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:45:53,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:03,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 992 ms: Could not connect to server')
+2026-12-09 21:46:03,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:13,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:46:13,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:23,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:46:23,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:33,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1006 ms: Could not connect to server')
+2026-12-09 21:46:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:43,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:46:43,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:46:53,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:46:53,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:47:03,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1022 ms: Could not connect to server')
+2026-12-09 21:47:03,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:47:13,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1010 ms: Could not connect to server')
+2026-12-09 21:47:13,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:47:23,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 986 ms: Could not connect to server')
+2026-12-09 21:47:23,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:47:33,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:47:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:47:43,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:47:43,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:49:33,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:53:03,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:55:54,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 21:58:04,hub_opentherm,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-09 22:00:35,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 22:04:05,hub_schedules,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 22:16:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 23:15:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 23:17:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-09 23:59:05,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 00:16:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:19:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:24:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:32:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:34:05,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 00:38:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:43:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 00:46:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:01:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:10:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:13:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:17:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:22:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:25:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:26:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:27:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:29:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:30:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:38:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 01:44:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 03:12:05,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-10 03:13:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 03:41:05,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 04:11:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 04:32:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 05:07:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 05:31:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 05:31:05,hub_schedules,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-10 05:43:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 06:06:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 06:26:15,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 06:49:15,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:00:25,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:09:35,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:09:55,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:10:15,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:10:45,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 2743 bytes received')
+2026-12-10 07:10:55,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-10 07:13:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:14:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:17:35,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:23:35,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 07:28:17,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:34:47,hub_schedules,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 07:36:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:41:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:41:17,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 07:41:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:42:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:43:37,hub_schedules,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-10 07:56:59,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:57:59,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 07:59:49,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:03:49,hub_opentherm,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 08:05:41,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:06:01,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:07:51,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:08:11,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:09:51,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:11:11,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:11:51,hub_opentherm,OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 0 bytes received')
+2026-12-10 08:14:59,hub,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-10 08:15:59,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:19:09,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:19:55,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:21:25,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:27:25,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:27:35,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:29:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:30:25,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:33:05,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:35:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:40:27,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:40:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:43:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:43:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:45:07,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:45:47,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:47:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:49:07,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 08:51:07,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:51:32,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:53:42,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:53:52,hub_opentherm,OSError('curl exit 52: curl: (52) Empty reply from server')
+2026-12-10 08:54:22,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 08:58:35,hub_status,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 09:01:25,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:01:45,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:01:45,hub_status,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 09:03:47,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 09:03:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:06:00,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 1320 bytes received')
+2026-12-10 09:06:10,hub,OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-10 09:11:34,hub_status,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 0 bytes received')
+2026-12-10 09:14:14,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:14:24,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:14:54,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:15:24,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:16:24,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:16:44,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:19:57,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:20:27,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:20:37,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:21:37,hub_opentherm,OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-10 09:22:20,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:25:40,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-10 09:27:00,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:27:21,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:28:51,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:29:51,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:30:11,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:30:41,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-10 09:30:41,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:31:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:36:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:43:02,hub,OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:49:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 09:58:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 11:08:02,hub,OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 4159 bytes received')
+2026-12-10 11:09:02,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 994 ms: Could not connect to server')
+2026-12-10 11:09:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 11:10:02,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 994 ms: Could not connect to server')
+2026-12-10 11:10:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 11:11:02,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1001 ms: Could not connect to server')
+2026-12-10 11:11:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 11:12:02,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 995 ms: Could not connect to server')
+2026-12-10 11:12:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"
+2026-12-10 11:13:02,hub,OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 996 ms: Could not connect to server')
+2026-12-10 11:13:02,hub_ping,"1 packets transmitted, 0 received, 100% packet loss, time 0ms"

@@ -178,3 +178,114 @@ time_utc,event,entity,detail
 2026-12-08 11:10:05,HUB_UNREACHABLE,,streak=3 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
 2026-12-08 11:11:05,HUB_REACHABLE_AGAIN,,"after 3 failed polls, 180s"
 2026-12-08 11:11:05,HUB_REBOOT_DETECTED,,"uptime 429s -> 59s, booted 2026-12-08T11:10:06, reason GENERAL_RST"
+2026-12-08 19:18:05,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-08 19:19:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-08 19:52:15,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-08 19:52:25,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 11:11:08,UFH_STALL_DETECTED,Downstairs,"room='Downstairs' demand>=50% for 120 min, temp 200 -> 201 (tenths), setpoint=210 ufh_relay_demand={1: 100, 2: None, 3: None, 4: None, 5: None, 6: None} channel_relay=Off interlock=False"
+2026-12-09 14:00:08,UFH_STALL_CLEARED,Downstairs,room='Downstairs' demand=33% temp=-32768
+2026-12-09 20:48:01,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7015 bytes received')
+2026-12-09 20:48:11,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 20:48:41,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-09 20:48:51,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 20:49:51,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-09 20:50:01,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 20:51:54,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 4159 bytes received')
+2026-12-09 20:52:05,HUB_UNREACHABLE,,streak=2 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 20:52:15,HUB_REACHABLE_AGAIN,,"after 2 failed polls, 21s"
+2026-12-09 20:52:57,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 20:53:07,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 20:54:07,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-09 20:54:17,HUB_UNREACHABLE,,streak=2 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 20:54:27,HUB_REACHABLE_AGAIN,,"after 2 failed polls, 20s"
+2026-12-09 20:56:27,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 20:56:37,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 20:57:07,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-09 20:57:17,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 21:20:10,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 7005 bytes received')
+2026-12-09 21:20:20,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 21:33:00,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-09 21:33:10,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-09 21:42:40,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 4159 bytes received')
+2026-12-09 21:42:50,HUB_UNREACHABLE,,streak=2 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 21:43:01,HUB_UNREACHABLE,,streak=3 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-09 21:43:13,HUB_UNREACHABLE,,streak=4 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:43:23,HUB_UNREACHABLE,,streak=5 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 992 ms: Could not connect to server')
+2026-12-09 21:43:33,HUB_UNREACHABLE,,streak=6 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1007 ms: Could not connect to server')
+2026-12-09 21:43:43,HUB_UNREACHABLE,,streak=7 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 993 ms: Could not connect to server')
+2026-12-09 21:43:53,HUB_UNREACHABLE,,streak=8 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1008 ms: Could not connect to server')
+2026-12-09 21:44:03,HUB_UNREACHABLE,,streak=9 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 969 ms: Could not connect to server')
+2026-12-09 21:44:13,HUB_UNREACHABLE,,streak=10 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1004 ms: Could not connect to server')
+2026-12-09 21:44:23,HUB_UNREACHABLE,,streak=11 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 991 ms: Could not connect to server')
+2026-12-09 21:44:33,HUB_UNREACHABLE,,streak=12 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:44:43,HUB_UNREACHABLE,,streak=13 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 991 ms: Could not connect to server')
+2026-12-09 21:44:53,HUB_UNREACHABLE,,streak=14 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1012 ms: Could not connect to server')
+2026-12-09 21:45:03,HUB_UNREACHABLE,,streak=15 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1026 ms: Could not connect to server')
+2026-12-09 21:45:13,HUB_UNREACHABLE,,streak=16 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1009 ms: Could not connect to server')
+2026-12-09 21:45:23,HUB_UNREACHABLE,,streak=17 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 989 ms: Could not connect to server')
+2026-12-09 21:45:33,HUB_UNREACHABLE,,streak=18 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:45:43,HUB_UNREACHABLE,,streak=19 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 989 ms: Could not connect to server')
+2026-12-09 21:45:53,HUB_UNREACHABLE,,streak=20 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:46:03,HUB_UNREACHABLE,,streak=21 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 992 ms: Could not connect to server')
+2026-12-09 21:46:13,HUB_UNREACHABLE,,streak=22 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:46:23,HUB_UNREACHABLE,,streak=23 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:46:33,HUB_UNREACHABLE,,streak=24 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1006 ms: Could not connect to server')
+2026-12-09 21:46:43,HUB_UNREACHABLE,,streak=25 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:46:53,HUB_UNREACHABLE,,streak=26 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1005 ms: Could not connect to server')
+2026-12-09 21:47:03,HUB_UNREACHABLE,,streak=27 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1022 ms: Could not connect to server')
+2026-12-09 21:47:13,HUB_UNREACHABLE,,streak=28 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1010 ms: Could not connect to server')
+2026-12-09 21:47:23,HUB_UNREACHABLE,,streak=29 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 986 ms: Could not connect to server')
+2026-12-09 21:47:33,HUB_UNREACHABLE,,streak=30 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1011 ms: Could not connect to server')
+2026-12-09 21:47:43,HUB_UNREACHABLE,,streak=31 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 990 ms: Could not connect to server')
+2026-12-09 21:47:53,HUB_REACHABLE_AGAIN,,"after 31 failed polls, 313s"
+2026-12-09 23:59:05,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 00:00:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-10 00:34:05,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 00:35:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-10 03:12:05,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-10 03:13:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-10 03:41:05,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 03:42:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-10 07:10:45,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8001 milliseconds with 2743 bytes received')
+2026-12-10 07:10:55,HUB_UNREACHABLE,,streak=2 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-10 07:11:05,HUB_REACHABLE_AGAIN,,"after 2 failed polls, 20s"
+2026-12-10 07:23:35,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 07:23:45,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 07:41:17,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 07:41:27,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:14:59,HUB_UNREACHABLE,,streak=1 OSError('curl exit 56: curl: (56) Recv failure: Connection reset by peer')
+2026-12-10 08:15:09,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:19:55,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:20:05,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:30:25,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:30:35,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:40:27,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:40:37,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:45:07,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:45:17,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:49:07,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 08:49:17,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 08:51:32,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 08:51:42,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 09:03:47,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8000 milliseconds with 0 bytes received')
+2026-12-10 09:03:57,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 09:06:00,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 1320 bytes received')
+2026-12-10 09:06:10,HUB_UNREACHABLE,,streak=2 OSError('curl exit 28: curl: (28) Connection timed out after 8002 milliseconds')
+2026-12-10 09:06:20,HUB_REACHABLE_AGAIN,,"after 2 failed polls, 20s"
+2026-12-10 09:25:40,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 5582 bytes received')
+2026-12-10 09:25:50,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 09:28:51,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:29:01,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 09:30:11,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:30:21,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 10s"
+2026-12-10 09:30:41,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 2743 bytes received')
+2026-12-10 09:30:52,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 11s"
+2026-12-10 09:43:02,HUB_UNREACHABLE,,streak=1 OSError('curl exit 18: curl: (18) transfer closed with outstanding read data remaining')
+2026-12-10 09:44:02,HUB_REACHABLE_AGAIN,,"after 1 failed polls, 60s"
+2026-12-10 11:08:02,HUB_UNREACHABLE,,streak=1 OSError('curl exit 28: curl: (28) Operation timed out after 8002 milliseconds with 4159 bytes received')
+2026-12-10 11:09:02,HUB_UNREACHABLE,,streak=2 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 994 ms: Could not connect to server')
+2026-12-10 11:10:02,HUB_UNREACHABLE,,streak=3 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 994 ms: Could not connect to server')
+2026-12-10 11:11:02,HUB_UNREACHABLE,,streak=4 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 1001 ms: Could not connect to server')
+2026-12-10 11:12:02,HUB_UNREACHABLE,,streak=5 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 995 ms: Could not connect to server')
+2026-12-10 11:13:02,HUB_UNREACHABLE,,streak=6 OSError('curl exit 7: curl: (7) Failed to connect to <hub> port 80 after 996 ms: Could not connect to server')
+2026-12-10 11:14:02,HUB_REACHABLE_AGAIN,,"after 6 failed polls, 360s"

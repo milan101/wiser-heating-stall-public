@@ -1,0 +1,31 @@
+12:28:20 downstairs sp 210 temp 212 dem 0 | ufh dem 0 ilk False | ch 0 relay Off
+=== 12:28:20 Downstairs -> 23C
+12:28:22 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 0 relay Off
+12:28:32 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:28:42 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:28:53 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:03 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:13 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:24 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:34 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:44 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:29:54 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:30:05 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:30:15 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:30:29 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+=== 12:30:29 Downstairs -> 23C
+12:30:30 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:30:40 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:30:50 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:00 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:12 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:23 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:33 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:43 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:31:54 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:05 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:15 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:26 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:37 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:47 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
+12:32:58 downstairs sp 230 temp 212 dem 100 | ufh dem 100 ilk True | ch 100 relay On
