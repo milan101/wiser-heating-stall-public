@@ -6,7 +6,7 @@ Data and test record for Drayton support ticket **#287110**.
 |---|---|
 | Hub | Wiser HubR `WiserHeat0690DD`, firmware 3.18.3 |
 | UFH controller | UFHFull, serial `7CC6B6FFFE1A7B04`, firmware 0.32.2, Zigbee node 50544, device id 6 |
-| Setup | One UFH zone ("Downstairs", relay 1) switching a circulation pump. Boiler contact = Hub Channel 1. One room thermostat (device 2), three iTRVs (devices 3-5) on radiators. Hub and controller share one fused spur. |
+| Setup | One UFH zone ("Downstairs", relay 1) switching a circulation pump. Boiler contact = Hub Channel 1. One room thermostat (device 2), three iTRVs (devices 3-5) on radiators. The same power-cycle button switches the Wiser HubR and the UFH manifold controller off and back on together via their shared fused spur. |
 | Logging | A small computer on site reads the hub's local API (`domain/`, `network/`, `schedules/`, `opentherm/`, `status/`) every 60 s, every 10 s around schedule changes. Original database extract runs from 5 Dec 14:25 to 10 Dec 12:34. The 18 Dec report includes separate sniffer measurements. |
 
 All times are GMT (= UTC). Temperatures are in tenths of a degree C, as the hub reports them.
@@ -20,6 +20,8 @@ and the hub's channel demand stays at 0, so the boiler is never called for under
 operation `InterlockActive` goes true in the same sample as the demand.
 
 ### [18 December update with Zigbee evidence](docs/ufh-dropout-2026-12-18.md)
+
+[Shared power-cycle test](docs/ufh-dropout-2026-12-18.md#controlled-power-cycle-on-18-december) — Both devices restarted together. During the deliberate outage the sniffer saw zero matching acknowledgements in 431 attempts.
 
 The controller stopped transmitting ordinary frames at 03:13:47, **before** the hub showed bindings Unchecked at 03:19 and NoSignal at 03:24. Most incoming packets still appeared to get radio acknowledgements. Normal transmissions resumed at 03:59 after a jump in the controller's security frame counter. At 07:30 the hub reported 100% UFH demand and two-way traffic was visible, but the interlock remained off through 08:51.
 

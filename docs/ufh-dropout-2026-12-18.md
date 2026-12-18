@@ -31,3 +31,22 @@ Please check whether the controller has a watchdog or recovery timeout around 45
 * **Earlier incidents.** In all 13 logged controller NoSignal transitions from 5 December through this morning, the most recent change in a non-null controller link measurement was at least ten minutes earlier. Bindings went Unchecked four to five minutes before NoSignal. The API stores changes only, so a stable measurement looks like a stale one. Only the latest event has packet evidence. Earlier API timings cannot establish that a binding operation caused the outage.
 
 [Minute-level observations](../data/ufh-radio-2026-12-18.csv) cover the overnight failure and first heat call. Counts include retransmissions. Signal columns give medians at the sniffer. The ACK columns use timing and sequence matching. Times are receiver estimates and can differ from the Pi clock by about one second.
+
+## Controlled power cycle on 18 December
+
+**The same power-cycle button switches the Wiser HubR and the UFH manifold controller off and back on together via their shared fused spur.** The household used this button on 18 December. Both devices restarted, so this test cannot establish which device needed a restart. Times below delimit radio observations, not the exact switch times. The hub reported GENERAL_RST and its uptime put startup at 09:41:31. The logger observed the API again at 09:41:34.
+
+| Sniffer observation | Overnight fault | Deliberate power cycle |
+|---|---:|---:|
+| Last controller transmission | 03:13:47 | 09:35:21 |
+| First returning transmission | 03:59:02 | 09:41:25 |
+| Gap | 45 min 15 s | 6 min 5 s |
+| Hub transmissions during gap | 842 | 0 |
+| Apparent controller ACKs / requests | 2,451 / 2,480 | 0 / 431 |
+| Controller security counter change | +2,294 | +205 |
+| First counter divisible by 4,096 | Yes | Yes |
+| First five broadcast lengths in bytes, excluding FCS | 45, 57, 57, 57, 57 | 45, 57, 57, 57, 57 |
+
+The 431 requests during the deliberate outage were clustered in the first 53 seconds, before the battery devices stopped retrying. The difference in ACK behaviour is strong evidence against a continuous loss of controller power overnight. The similar startup sequences and counter alignment support a restart or radio stack reinitialisation at the end of the overnight gap. They cannot distinguish a watchdog reset, a firmware recovery action or a brief power interruption at that point.
+
+After the deliberate restart, the hub and controller were already exchanging packets while the room thermostat had yet to report. At 09:46:50 the room temperature was invalid (−32768), demand was 33%, interlock was absent and the channel relay was off. That interval cannot be used to judge whether the original heating fault cleared.
