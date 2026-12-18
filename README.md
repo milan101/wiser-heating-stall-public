@@ -1,4 +1,4 @@
-# Wiser underfloor heating controller: logged faults, 5-10 December 2026
+# Wiser underfloor heating controller: logged faults, 5-18 December 2026
 
 Data and test record for Drayton support ticket **#287110**.
 
@@ -7,7 +7,7 @@ Data and test record for Drayton support ticket **#287110**.
 | Hub | Wiser HubR `WiserHeat0690DD`, firmware 3.18.3 |
 | UFH controller | UFHFull, serial `7CC6B6FFFE1A7B04`, firmware 0.32.2, Zigbee node 50544, device id 6 |
 | Setup | One UFH zone ("Downstairs", relay 1) switching a circulation pump. Boiler contact = Hub Channel 1. One room thermostat (device 2), three iTRVs (devices 3-5) on radiators. Hub and controller share one fused spur. |
-| Logging | A small computer on site reads the hub's local API (`domain/`, `network/`, `schedules/`, `opentherm/`, `status/`) every 60 s, every 10 s around schedule changes. 5 Dec 14:25 to 10 Dec 12:34. |
+| Logging | A small computer on site reads the hub's local API (`domain/`, `network/`, `schedules/`, `opentherm/`, `status/`) every 60 s, every 10 s around schedule changes. Original database extract runs from 5 Dec 14:25 to 10 Dec 12:34. The 18 Dec report includes separate sniffer measurements. |
 
 All times are GMT (= UTC). Temperatures are in tenths of a degree C, as the hub reports them.
 
@@ -19,16 +19,11 @@ the hub is sending the zone 100 % demand and the controller's Zone 1 LED is on, 
 and the hub's channel demand stays at 0, so the boiler is never called for underfloor heating. In normal
 operation `InterlockActive` goes true in the same sample as the demand.
 
-**Update 10 Dec: the stuck state comes from the controller rejoining the network, with or without a
-power cut.** The controller leaves the Zigbee network 4-5 minutes after the hub re-checks the bindings of
-it and its child devices, and rejoins 45-46 minutes later (10 of 11 such checks since 5 Dec). During a
-dropout its Setup LED flashes amber ("attempting to link with the Wiser Hub"). Most rejoins are healthy;
-on **9 Dec at 09:10 a rejoin came back stuck with no power interruption and no hub restart**, and stayed
-stuck until the next dropout and rejoin at 14:46. On 7-8 Dec the stuck state followed short power
-interruptions, which also make the controller rejoin. See
-[9-10 December](#9-10-december-dropouts-after-binding-checks-and-a-stuck-rejoin-without-a-power-cut).
+### [18 December update with Zigbee evidence](docs/ufh-dropout-2026-12-18.md)
 
-The radio link was good throughout (-55 to -65 dBm both ways, "Good"/"VeryGood").
+The controller stopped transmitting ordinary frames at 03:13:47, **before** the hub showed bindings Unchecked at 03:19 and NoSignal at 03:24. Most incoming packets still appeared to get radio acknowledgements. Normal transmissions resumed at 03:59 after a jump in the controller's security frame counter. At 07:30 the hub reported 100% UFH demand and two-way traffic was visible, but the interlock remained off through 08:51.
+
+[Download the radio observations](data/ufh-radio-2026-12-18.csv). The earlier sections below describe hub observations and on-site tests. Their references to rejoining describe apparent recovery in the API. The packet evidence changes the inferred sequence and leaves the cause open.
 
 ## Normal operation, for reference
 
